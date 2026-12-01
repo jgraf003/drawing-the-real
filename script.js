@@ -10,7 +10,7 @@ const overviewButton = document.querySelector('.overview-toggle');
 const closeButton = document.querySelector('.close-overview');
 let slide = 1;
 let touchStart = 0;
-const pathFor = n => `assets/slides/slide-${String(n).padStart(2, '0')}.webp`;
+const pathFor = n => `slide-${String(n).padStart(2, '0')}.webp`;
 const labelFor = n => `${String(n).padStart(2, '0')} · ${titles[n - 1]}`;
 function show(n, updateHash = true) {
   slide = Math.max(1, Math.min(total, n));
